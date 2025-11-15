@@ -1,0 +1,13 @@
+# Ambiente virtual
+venv/
+
+# Arquivos do Django
+__pycache__/
+*.pyc
+db.sqlite3
+
+# Configurações do VSCode
+.vscode/
+
+# Arquivos temporários
+*.log
